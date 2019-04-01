@@ -1,1 +1,1 @@
-Our  product is  an extention to a plugin that allows users to post and be able to vote 
+# Our  product is  an extention to a plugin that allows users to post and be able to vote 
