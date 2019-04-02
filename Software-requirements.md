@@ -17,7 +17,16 @@ The operating environment will be majority of browsers as we will integrate supp
 
 
 ### 1.6 Assumptions and Dependencies
-Our assumption and dependencies include the fact that we will be receiving the databases of students.We assume that we are working with dedicate users that will use the forum effectively and only post things relevent to the course.
+Our assumption and dependencies include the fact that we will be receiving the databases of students.We assume that we are working with dedicate users that will use the forum effectively and only post things relevant to the course.
+
+## 2 Intended User and User Goals
+Our intended users are Lectures and Students.Members should be able to acces the forum to post and vote.
+
+### 2.1 User Level Goals
+As a student should have the ability to post,comment and vote.A lecture needs to be able to manage the forum.
+
+### 2.2 Environment
+Either at home,varcity or anywhere with internet access
 
 
 ###   5.1 Correctness
