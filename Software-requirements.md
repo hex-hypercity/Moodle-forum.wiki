@@ -1,6 +1,23 @@
 
 ***
-## 1.1 Objective
+### 1.1 Objective
+Our objective is to create a moodle forum where users are able to downvote and upvote on a discussion.They should be able to rank according to the votes.
+
+### 1.2 Product Overview
+Our product is an extention to a plugin that allows users to post a discussion and also to vote on that discussion
+
+### 1.3 Product Function
+Our product main functions is that it'll make easier for students to find the most useful discussion by checking it's number of votes.On this platform it also gives a lecture a sense of class understanding on the module.
+
+### 1.4 User Classes and Characteristic
+Our user class will be Lectures, Students and School Administrators.A Lectures will be the main user because he/she will be the one handling the forum will be structured.
+
+### 1.5 Operating Environment
+The operating environment will be majority of browsers as we will integrate support for most big browsers, the coding environment will be dependent on the section that is being developed. This means that certain sections can or may be developed in an environment of Visual Studio, NetBeans and Eclipse and the languages could possibly be JQuery, Javascript, MySQL, PHP, Bootstrap, and Python. Travis are Coveralls will be integrated into our GitHub to allow for ease of testing and constant integration.
+
+
+### 1.6 Assumptions and Dependencies
+Our assumption and dependencies include the fact that we will be receiving the databases of students.We assume that we are working with dedicate users that will use the forum effectively and only post things relevent to the course.
 
 
 ###   5.1 Correctness
