@@ -56,3 +56,5 @@ The languages that will be used in our program will be PHP and Javascript for st
 ## 7. Security Requirements
 System requires valid user login details and they will be unique for every user to prevent cross contamination of private user info such as personal details and password.
      
+## Case diagram
+![Case diagram(1)](https://user-images.githubusercontent.com/30465580/55580580-251e7f80-571b-11e9-986e-375921a6c753.jpg)
