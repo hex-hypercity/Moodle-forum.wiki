@@ -36,7 +36,8 @@ Either at home,varcity or anywhere with internet access
 ## Case diagram
 ![Case diagram(1)](https://user-images.githubusercontent.com/30465580/55580580-251e7f80-571b-11e9-986e-375921a6c753.jpg)
 
-
+## Development Diagram
+![image](https://user-images.githubusercontent.com/47977371/55688670-49789700-597b-11e9-8feb-c9d167442cc7.png)
 
 
 
