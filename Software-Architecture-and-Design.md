@@ -30,7 +30,7 @@ Either at home,varsity or anywhere with internet access
 
 # 3 Architecture
 ## Component Diagram
-![Component Diagram](https://github.com/hex-hypercity/Moodle-forum/blob/master/Untitled%20Diagram.png)
+![image](https://user-images.githubusercontent.com/47977371/57038556-7bb7a480-6c5a-11e9-87a8-6d579c378307.png)
 
 
 ## Case diagram
