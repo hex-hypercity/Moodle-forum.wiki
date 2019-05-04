@@ -70,7 +70,7 @@ The languages that will be used in our program will be PHP and Javascript for st
 System requires valid user login details and they will be unique for every user to prevent cross contamination of private user info such as personal details and password.
 
 ## 6 Quality
-###6.1 Correctness
+### 6.1 Correctness
 The lecture and students will login into the system.They then access the forum where they can post,comment and like a post.
 
 ### 6.2 Reliability and Efficiency
