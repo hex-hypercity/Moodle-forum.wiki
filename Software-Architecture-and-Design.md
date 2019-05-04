@@ -37,7 +37,7 @@ Either at home,varsity or anywhere with internet access
 ![Case diagram(1)](https://user-images.githubusercontent.com/30465580/55580580-251e7f80-571b-11e9-986e-375921a6c753.jpg)
 
 ## Development Diagram
-![image](https://user-images.githubusercontent.com/47977371/55688670-49789700-597b-11e9-8feb-c9d167442cc7.png)
+![image](https://user-images.githubusercontent.com/47977371/57181400-67aab780-6e93-11e9-80fe-023c36fb6461.png)
 
 ## Activity Diagram
 Activity Diagram to see how a user logs into the system and if authenticated redirected to their respective homepage
