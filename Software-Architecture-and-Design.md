@@ -64,4 +64,36 @@ The languages that will be used in our program will be PHP and Javascript for st
 
 ## 6. Security Requirements
 System requires valid user login details and they will be unique for every user to prevent cross contamination of private user info such as personal details and password.
-     
+
+## 6 Quality
+###6.1 Correctness
+The lecture and students will login into the system.They then access the forum where they can post,comment and like a post.
+
+### 6.2 Reliability and Efficiency
+Since moodle forum is a web-application,the reliability of the system is reliant on the performance and response time of the server and internet connection.
+
+### 6.3 Usability and Portability
+
+We want to implement the user interface to be as simple and user friendly as we can make it,to promote ease-of-use over ease-of-learning. We will make use of HCI principles and keep consistency throughout the web-application's interfaces.
+This will allow users to become comfortable and familiar within using the system. Since moodle forum is an online web-application it can be used on all supporting wed browsers(PC and mobile devices) and this will allow the user to access moodle forum wherever they may be,granted they have good internet connection
+
+### 6.4 Maintainability,Flexibility and Re-usability
+
+Throughout implementation, we will develop the back-end and front-end software in a logical and consistent way so that we may easily make software changes if needed and if a problem occurs, we may locate and fix the issue easily. This also allows us to adequately reuse some parts of the software.
+
+### 6.5 Testability
+
+To ensure that our system is implemented correctly we have utilised test driven development and continuous integration throughout the Software Development Life Cycle(SDLC). As well we have made sure to also make use of interface, validation and database testing.
+
+Test Driven Development and Continuous Integration has been utilised complimentary to one another by the fact that we only provided resources or developed a component if we knew how it was to be tested. All of our documentation and code, with tests, have consistently been pushed and stored on our GIT repository. This means that every new component that was being made and added to GIT would be tested as whole and see of the system worked as a whole with each unit working with one another.
+
+Interface testing will be used to check that all UI components (such as buttons) work and trigger their respective processes such as passing data from the forms to the database, changing pages, etc.
+
+Validation testing will be used to check and ensure that all data entered and passed from the interface forms to the database is of correct data type and format.
+
+Database testing will be used to check and ensure that data is captured and stored correctly within their respective data stores and attributes.
+
+
+
+
+
