@@ -37,7 +37,7 @@ Either at home,varsity or anywhere with internet access
 ![Case diagram(1)](https://user-images.githubusercontent.com/30465580/57184109-b1f16000-6eb6-11e9-82b1-df5c84fe609c.png)
 
 ## Deployment Diagram
-![image](https://user-images.githubusercontent.com/47977371/57181400-67aab780-6e93-11e9-80fe-023c36fb6461.png)
+![image](https://user-images.githubusercontent.com/47977371/57226756-fb08f780-700f-11e9-8f5f-4dcd59e91664.png)
 
 Login Activity Diagram
 
