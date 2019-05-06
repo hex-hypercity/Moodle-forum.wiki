@@ -29,9 +29,6 @@ As a student should have the ability to post,comment and vote.A lecture needs to
 Either at home,varsity or anywhere with internet access
 
 # 3 Architecture
-## Component Diagram
-![image](https://user-images.githubusercontent.com/47977371/57038556-7bb7a480-6c5a-11e9-87a8-6d579c378307.png)
-
 
 ## Case diagram
 ![Case diagram(1)](https://user-images.githubusercontent.com/30465580/57184109-b1f16000-6eb6-11e9-82b1-df5c84fe609c.png)
@@ -39,12 +36,17 @@ Either at home,varsity or anywhere with internet access
 ## Deployment Diagram
 ![image](https://user-images.githubusercontent.com/47977371/57226756-fb08f780-700f-11e9-8f5f-4dcd59e91664.png)
 
+
+## Component Diagram
+![image](https://user-images.githubusercontent.com/47977371/57038556-7bb7a480-6c5a-11e9-87a8-6d579c378307.png)
+
+## Activity Diagrams
+
 Login Activity Diagram
 
 ![image](https://user-images.githubusercontent.com/47977371/57225475-bf206300-700c-11e9-90f2-9fc0f68af16f.png)
 
 
-## Activity Diagram
 Activity Diagram to see how a user logs into the system and if authenticated redirected to their respective homepage
 
 ![image](https://user-images.githubusercontent.com/47977371/57181177-b2770000-6e90-11e9-99a4-ab6ce38682ec.png)
