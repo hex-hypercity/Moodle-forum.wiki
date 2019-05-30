@@ -52,7 +52,7 @@ Login Activity Diagram
 
 Activity Diagram to see how a user logs into the system and if authenticated redirected to their respective homepage
 
-![image](https://user-images.githubusercontent.com/47977371/57181177-b2770000-6e90-11e9-99a4-ab6ce38682ec.png)
+![image](https://user-images.githubusercontent.com/47977371/58670915-0dd9c800-8341-11e9-94f2-3b763a003dc9.png)
 
 
 
