@@ -33,6 +33,9 @@ Either at home,varsity or anywhere with internet access
 ## Case diagram
 ![Case diagram(1)](https://user-images.githubusercontent.com/30465580/57184109-b1f16000-6eb6-11e9-82b1-df5c84fe609c.png)
 
+![Case diagram2](https://user-images.githubusercontent.com/30465580/58669443-8db16380-833c-11e9-98e8-1cce39d7bcc0.png)
+
+
 ## Deployment Diagram
 ![image](https://user-images.githubusercontent.com/47977371/57226756-fb08f780-700f-11e9-8f5f-4dcd59e91664.png)
 
